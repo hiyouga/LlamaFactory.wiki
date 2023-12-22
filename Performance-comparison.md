@@ -16,7 +16,7 @@ LoRA Modules: **q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj**
 | HF+FA2      |  16  | 2954 | 17GB |      123% |
 | Unsloth+FA2 |  16  | 4007 | 16GB |  **168%** |
 | HF          |   4  | 2415 |  9GB |      101% |
-| Unsloth+FA2 |   4  | 3726 |  -GB |  **160%** |
+| Unsloth+FA2 |   4  | 3726 |  7GB |  **160%** |
 
 - TGS: tokens per GPU per second
 - Model: LLaMA2-7B
