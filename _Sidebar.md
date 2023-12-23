@@ -30,13 +30,13 @@
 
 ### Features
 
-- Parallelism (WIP)
+- [Parallelism (WIP)](Parallelism)
 
-- Acceleration (WIP)
+- [Acceleration (WIP)](Acceleration)
 
-- Low-resource Training (WIP)
+- [Memory Saving (WIP)](Memory-Saving)
 
-- Others (WIP)
+- [Others (WIP)](其他)
 
 ## 中文文档
 
@@ -68,12 +68,12 @@
 
 - [评估（未完成）](评估)
 
-### 特色
+### 特性
 
-- 并行化（未完成）
+- [并行化（未完成）](并行化)
 
-- 训练加速（未完成）
+- [速度优化（未完成）](速度优化)
 
-- 低资源训练（未完成）
+- [空间优化（未完成）](空间优化)
 
-- 其他（未完成）
+- [其他（未完成）](其他)
