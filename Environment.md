@@ -38,3 +38,6 @@ install torch and test mps with
 import torch  
 assert torch.backends.mps.is_available() is True
 ```
+
+### Python packages
+
