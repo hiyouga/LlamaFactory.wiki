@@ -1,10 +1,17 @@
-# Training Approaches
+## Training Approaches
 
-## Full-parameter
+### Full-parameter
 
-## Partial-parameter
+### Partial-parameter
 
-## LoRA
+### LoRA
 
-# Training Parameters
+## Training Parameters
 
+### Steps
+
+### Sequence length
+
+### Optimizer
+
+### Evaluation
