@@ -1,0 +1,79 @@
+## English Docs
+
+### Requirements
+
+- Environment (WIP)
+
+- Models (WIP)
+
+- Datasets (WIP)
+
+### Usage
+
+- Command Line Interface (WIP)
+
+- LLaMA Board (WIP)
+
+### Guides
+
+- Pre-Training (WIP)
+
+- Supervised Fine-Tuning (WIP)
+
+- Preference Optimization (WIP)
+
+- Inference (WIP)
+
+- Deployment (WIP)
+
+- Evaluation (WIP)
+
+### Features
+
+- Parallelism (WIP)
+
+- Acceleration (WIP)
+
+- Low-resource Training (WIP)
+
+- Others (WIP)
+
+## 中文文档
+
+### 前期准备
+
+- 环境（未完成）
+
+- 模型（未完成）
+
+- 数据集（未完成）
+
+### 使用方法
+
+- 命令行接口（未完成）
+
+- LLaMA Board（未完成）
+
+### 导引
+
+- 预训练（未完成）
+
+- 指令监督微调（未完成）
+
+- 偏好优化（未完成）
+
+- 推理（未完成）
+
+- 部署（未完成）
+
+- 评估（未完成）
+
+### 特色
+
+- 并行化（未完成）
+
+- 训练加速（未完成）
+
+- 低资源训练（未完成）
+
+- 其他（未完成）
