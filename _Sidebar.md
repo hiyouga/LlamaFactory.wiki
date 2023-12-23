@@ -16,9 +16,9 @@
 
 ### Guides
 
-- [Pre Training (WIP)](Pre-Training)
+- [Pretraining (WIP)](Pretraining)
 
-- [Supervised Fine Tuning (WIP)](Supervised-Fine‐Tuning)
+- [Supervised Finetuning (WIP)](Supervised-Finetuning)
 
 - [Preference Optimization (WIP)](Preference-Optimization)
 
