@@ -4,15 +4,15 @@
 
 - [Environment (WIP)](Environment)
 
-- Models (WIP)
+- [Models (WIP)](Models)
 
-- Datasets (WIP)
+- [Datasets (WIP)](Datasets)
 
 ### Usage
 
-- Command Line Interface (WIP)
+- [Command Line Interface (WIP)](Command Line Interface)
 
-- LLaMA Board (WIP)
+- [LLaMA Board Web UI (WIP)](LLaMA Board Web UI)
 
 ### Guides
 
@@ -44,15 +44,15 @@
 
 - [环境（未完成）](环境)
 
-- 模型（未完成）
+- [模型（未完成）](模型)
 
-- 数据集（未完成）
+- [数据集（未完成）](数据集)
 
 ### 使用方法
 
-- 命令行接口（未完成）
+- [命令行接口（未完成）](命令行接口)
 
-- LLaMA Board（未完成）
+- [LLaMA Board（未完成）](LLaMA Board 网页接口)
 
 ### 导引
 
