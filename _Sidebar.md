@@ -10,9 +10,9 @@
 
 ### Usage
 
-- [Command Line Interface (WIP)](Command Line Interface)
+- [Command Line Interface (WIP)](Command-Line-Interface)
 
-- [LLaMA Board Web UI (WIP)](LLaMA Board Web UI)
+- [LLaMA Board Web UI (WIP)](LLaMA-Board-Web-UI)
 
 ### Guides
 
@@ -52,7 +52,7 @@
 
 - [命令行接口（未完成）](命令行接口)
 
-- [LLaMA Board（未完成）](LLaMA Board 网页接口)
+- [LLaMA Board（未完成）](LLaMA-Board-网页接口)
 
 ### 导引
 
