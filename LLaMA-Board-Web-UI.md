@@ -2,4 +2,4 @@
 
 # Hugging Face Spaces
 
-# ModelScoe Studios
+# ModelScope Studios
