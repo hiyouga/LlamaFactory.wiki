@@ -16,17 +16,17 @@
 
 ### Guides
 
-- Pre-Training (WIP)
+- [Pre-Training (WIP)](Pre-Training)
 
-- Supervised Fine-Tuning (WIP)
+- [Supervised Fine-Tuning (WIP)](Supervised-Fine‐Tuning)
 
-- Preference Optimization (WIP)
+- [Preference Optimization (WIP)](Preference-Optimization)
 
-- Inference (WIP)
+- [Inference (WIP)](Inference)
 
-- Deployment (WIP)
+- [Deployment (WIP)](Deployment)
 
-- Evaluation (WIP)
+- [Evaluation (WIP)](Evaluation)
 
 ### Features
 
@@ -52,21 +52,21 @@
 
 - [命令行接口（未完成）](命令行接口)
 
-- [LLaMA Board（未完成）](LLaMA-Board-网页接口)
+- [LLaMA Board 网页接口（未完成）](LLaMA-Board-网页接口)
 
 ### 导引
 
-- 预训练（未完成）
+- [预训练（未完成）](预训练)
 
-- 指令监督微调（未完成）
+- [指令监督微调（未完成）](指令监督微调)
 
-- 偏好优化（未完成）
+- [偏好优化（未完成）](偏好优化)
 
-- 推理（未完成）
+- [推理（未完成）](推理)
 
-- 部署（未完成）
+- [部署（未完成）](部署)
 
-- 评估（未完成）
+- [评估（未完成）](评估)
 
 ### 特色
 
