@@ -19,9 +19,10 @@ import torch
 assert torch.cuda.is_available() is True
 ```
 
-#### Ampere Architecture
+FlashAttention-2 requires sm>=8.0
+LLM.int8 (8-bit quantization) requires sm>=7.5
 
-#### Volta Architecture
+https://arnon.dk/matching-sm-architectures-arch-and-gencode-for-various-nvidia-cards/
 
 ### Ascend NPU
 
