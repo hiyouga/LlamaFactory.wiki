@@ -26,7 +26,12 @@ https://arnon.dk/matching-sm-architectures-arch-and-gencode-for-various-nvidia-c
 
 ### Ascend NPU
 
-Use `torch-npu`
+NPU requires torch adapter, follow
+
+https://github.com/Ascend/pytorch
+
+If you are using deepspeed, you are also required to install the deepspeed adapter for NPU
+https://github.com/Ascend/DeepSpeed
 
 ### AMD GPU
 
